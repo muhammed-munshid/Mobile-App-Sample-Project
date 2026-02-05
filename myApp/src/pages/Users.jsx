@@ -9,9 +9,9 @@ export default function Users() {
   const history = useHistory();
 
   const users = [
-    { id: 1, name: "Ali" },
-    { id: 2, name: "Rahul" },
-    { id: 3, name: "Sara" }
+    { id: 1, name: "Aswin" },
+    { id: 2, name: "Adhil" },
+    { id: 3, name: "Hashif" }
   ];
 
   return (

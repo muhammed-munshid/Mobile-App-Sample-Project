@@ -8,9 +8,9 @@ import { useParams } from 'react-router-dom';
 export default function UserDetails() {
     const { id } = useParams();
     const users = [
-        { id: 1, name: "Ali" },
-        { id: 2, name: "Rahul" },
-        { id: 3, name: "Sara" }
+        { id: 1, name: "Aswin" },
+        { id: 2, name: "Adhil" },
+        { id: 3, name: "Hashif" }
     ];
 
     const user = users.find(u => u.id == id);
